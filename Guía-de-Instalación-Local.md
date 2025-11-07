@@ -51,11 +51,13 @@ JWT_EXPIRES_IN=1h
 CLOUDINARY_URL=cloudinary://<tu_api_key>:<tu_api_secret>@<tu_cloud_name>
 MERCADOPAGO_ACCESS_TOKEN=APP_USR-<tu_token_de_acceso>
 GEMINI_API_KEY=AIzaSy...
+```
 
-Ejecutar el Servidor
+
+### 5. Ejecutar el Servidor
 
 Inicia la API en modo de desarrollo:
-
+```bash
 npm run dev
-
+```
 El servidor se iniciará en http://localhost:3000/.
