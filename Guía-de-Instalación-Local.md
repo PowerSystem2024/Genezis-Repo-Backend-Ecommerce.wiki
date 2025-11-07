@@ -11,8 +11,8 @@ Esta guía te permite configurar y ejecutar el servidor API en tu entorno de des
 
 1.  Clona el repositorio e ingresa al directorio:
     ```bash
-    git clone <URL_DEL_REPOSITORIO_BACKEND>
-    cd genezis-repo-backend-ecommerce
+    git clone https://github.com/PowerSystem2024/Genezis-Repo-Backend-Ecommerce
+    cd Genezis-Repo-Backend-Ecommerce
     ```
 2.  Instala todas las dependencias (Express, pg, bcrypt, jsonwebtoken, etc.):
     ```bash
